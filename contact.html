@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Upchaar physiotherapy dr jay bhatt</title>
+    <meta name="description" content="Book your physiotherapy session at Upchaar physiotherapy dr jay bhatt in Bhavnagar. Expert care for orthopedic, sports, and post-surgical recovery.">
+    <meta property="og:title" content="Contact & Booking | Upchaar physiotherapy dr jay bhatt">
+    <meta property="og:description" content="Professional physiotherapy services in Bhavnagar. Restore your movement and quality of life.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f5132',
+                        secondary: '#e0f2f1',
+                        accent: '#d97706',
+                        surface: '#f8fafc',
+                        ink: '#1e293b'
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "LocalBusiness", "name": "Upchaar physiotherapy dr jay bhatt", "address": {"@type": "PostalAddress", "streetAddress": "Sangat apartment, circuit house street, Waghawadi Rd., Bhavnagar, Gujarat 364001"}, "telephone": "081603 70714", "aggregateRating": {"@type": "AggregateRating", "ratingValue": "5.0", "reviewCount": "165"}}</script>
+</head>
+<body class="bg-surface text-ink font-sans overflow-x-hidden">
+
+<header class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-md shadow-slate-900/10">
+    <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+        <a href="index.html" class="flex items-center gap-2 font-heading font-bold text-xl text-primary">
+            <svg class="w-8 h-8" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+            UB
+        </a>
+        <div class="hidden md:flex gap-6 font-medium">
+            <a href="index.html" class="hover:text-primary">Home</a>
+            <a href="about.html" class="hover:text-primary">About</a>
+            <a href="services.html" class="hover:text-primary">Services</a>
+            <a href="reviews.html" class="hover:text-primary">Reviews</a>
+            <a href="contact.html" class="text-primary border-b-2 border-primary">Contact</a>
+        </div>
+        <div class="hidden md:flex gap-3">
+            <a href="tel:08160370714" class="px-4 py-2 bg-secondary text-primary rounded-xl font-bold">Call Now</a>
+            <a href="contact.html" class="px-4 py-2 bg-primary text-white rounded-xl font-bold">Book Visit</a>
+        </div>
+        <button id="menu-btn" class="md:hidden p-2">Menu</button>
+    </nav>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-4 flex flex-col gap-4">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="reviews.html">Reviews</a><a href="contact.html" class="text-primary font-bold">Contact</a>
+    </div>
+</header>
+
+<main class="max-w-7xl mx-auto px-4 py-12">
+    <h1 class="text-4xl font-heading font-bold text-primary mb-8">Contact & Booking</h1>
+    
+    <div class="grid md:grid-cols-2 gap-12">
+        <section>
+            <div class="grid grid-cols-2 gap-4 mb-8">
+                <a href="tel:08160370714" class="p-6 bg-white rounded-xl shadow-md border border-slate-100 text-center">
+                    <span class="block font-bold">Call Us</span>
+                    <span class="text-sm text-slate-600">081603 70714</span>
+                </a>
+                <a href="https://wa.me/918160370714" class="p-6 bg-white rounded-xl shadow-md border border-slate-100 text-center">
+                    <span class="block font-bold">WhatsApp</span>
+                    <span class="text-sm text-slate-600">Message Us</span>
+                </a>
+            </div>
+            <div class="p-6 bg-white rounded-xl shadow-md border border-slate-100 mb-8">
+                <h3 class="font-bold mb-2">Location & Hours</h3>
+                <p class="text-sm text-slate-600 mb-4">Sangat apartment, circuit house street, Waghawadi Rd., Bhavnagar, Gujarat 364001</p>
+                <p class="text-sm font-medium text-primary">Mon - Sat: By Appointment / Call for Hours</p>
+            </div>
+            <iframe class="w-full h-64 rounded-xl shadow-md" src="https://maps.google.com/maps?q=Upchaar%20physiotherapy%20dr%20jay%20bhatt%20Sangat%20apartment%2C%20circuit%20house%20street%2C%20Waghawadi%20Rd.%2C%20Bhavnagar%2C%20Gujarat%20364001&output=embed"></iframe>
+        </section>
+
+        <section class="bg-white p-8 rounded-xl shadow-md border border-slate-100">
+            <h2 class="text-2xl font-heading font-bold mb-6">Book an Appointment</h2>
+            <form id="booking-form" class="space-y-4">
+                <input type="text" id="name" placeholder="Full Name" required class="w-full p-3 border rounded-xl">
+                <input type="tel" id="phone" placeholder="Phone Number" required class="w-full p-3 border rounded-xl">
+                <select id="service" class="w-full p-3 border rounded-xl">
+                    <option>Orthopedic Rehabilitation</option>
+                    <option>Sports Injury Management</option>
+                    <option>Pain Management Therapy</option>
+                    <option>Post-Surgical Recovery</option>
+                    <option>Geriatric Physiotherapy</option>
+                </select>
+                <input type="datetime-local" id="date" required class="w-full p-3 border rounded-xl">
+                <textarea id="message" placeholder="Message" class="w-full p-3 border rounded-xl"></textarea>
+                <button type="submit" class="w-full bg-primary text-white py-3 rounded-xl font-bold hover:bg-opacity-90">Send Inquiry</button>
+            </form>
+            <div id="confirmation" class="hidden mt-4 p-4 bg-secondary text-primary rounded-xl text-center font-medium">
+                Thank you! Redirecting to WhatsApp to confirm your request...
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer class="bg-ink text-white py-12 mt-12">
+    <div class="max-w-7xl mx-auto px-4 text-center">
+        <p class="font-heading text-xl mb-4">Upchaar physiotherapy dr jay bhatt</p>
+        <div class="flex justify-center gap-6 text-sm mb-8">
+            <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="reviews.html">Reviews</a><a href="contact.html">Contact</a>
+        </div>
+        <p class="text-slate-400 text-xs">&copy; 2025 Upchaar Physiotherapy. All rights reserved.</p>
+    </div>
+</footer>
+
+<a href="https://wa.me/918160370714" class="fixed bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-lg z-50">WhatsApp</a>
+
+<script>
+    document.getElementById('menu-btn').addEventListener('click', () => document.getElementById('mobile-menu').classList.toggle('hidden'));
+    
+    document.getElementById('booking-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('name').value;
+        const service = document.getElementById('service').value;
+        const phone = document.getElementById('phone').value;
+        const msg = `Hi, I am ${name}. I would like to book an appointment for ${service}.`;
+        document.getElementById('confirmation').classList.remove('hidden');
+        setTimeout(() => {
+            window.location.href = `https://wa.me/918160370714?text=${encodeURIComponent(msg)}`;
+        }, 1500);
+    });
+</script>
+</body>
+</html>

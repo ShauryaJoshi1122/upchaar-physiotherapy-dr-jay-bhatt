@@ -1,0 +1,43 @@
+{
+  "niche": "Physiotherapy & Rehabilitation",
+  "tone": "Professional, compassionate, restorative",
+  "tagline": "Restoring movement, enhancing your quality of life.",
+  "primary_hex": "#0f5132",
+  "secondary_hex": "#e0f2f1",
+  "accent_hex": "#d97706",
+  "surface_hex": "#f8fafc",
+  "ink_hex": "#1e293b",
+  "heading_font": "Outfit",
+  "body_font": "Plus Jakarta Sans",
+  "border_radius": "rounded-xl",
+  "shadow_style": "shadow-md shadow-slate-900/10",
+  "brand_initials": "UB",
+  "services": [
+    {
+      "name": "Orthopedic Rehabilitation",
+      "short": "Specialized recovery programs for joint and bone-related injuries.",
+      "benefit": "Regain full range of motion and functional independence."
+    },
+    {
+      "name": "Sports Injury Management",
+      "short": "Targeted therapy to treat and prevent athletic strain.",
+      "benefit": "Return to your favorite activities stronger and safer."
+    },
+    {
+      "name": "Pain Management Therapy",
+      "short": "Evidence-based techniques to reduce chronic and acute pain.",
+      "benefit": "Experience long-term relief without reliance on medication."
+    },
+    {
+      "name": "Post-Surgical Recovery",
+      "short": "Guided physical therapy following orthopedic surgical procedures.",
+      "benefit": "Accelerated healing and optimal post-op outcomes."
+    },
+    {
+      "name": "Geriatric Physiotherapy",
+      "short": "Gentle, effective movement therapy for aging adults.",
+      "benefit": "Improved balance, mobility, and daily confidence."
+    }
+  ],
+  "business_hours": "Mon - Sat: By Appointment / Call for Hours"
+}
